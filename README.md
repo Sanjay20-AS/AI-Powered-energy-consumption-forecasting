@@ -1,0 +1,79 @@
+# AI-Powered Energy Consumption Forecasting System
+
+## Project Overview
+The AI-Powered Energy Consumption Forecasting System is a modular Python project aimed at analyzing historical energy usage patterns, engineering relevant temporal and environmental features, training machine learning forecasting models, simulating consumption scenarios, and presenting insights through an interactive dashboard.
+
+## Problem Statement
+Accurate energy consumption forecasting is essential for grid stability, cost optimization, and sustainable resource planning. Manual or static estimation methods often fail to capture complex temporal trends, seasonal variations, and external factors. This project aims to build a structured, data-driven forecasting pipeline to address these challenges.
+
+## Project Objectives
+- Establish a clean, modular, and maintainable Python codebase.
+- Prepare a structured pipeline for raw, processed, and simulated energy datasets.
+- Develop and evaluate machine learning models for energy consumption forecasting.
+- Support scenario-based energy consumption simulation.
+- Provide an interactive dashboard for visualizing forecasts and simulation results.
+
+## Planned Features
+- Data ingestion and preprocessing (`src/data/`)
+- Feature engineering for time-series and contextual variables (`src/features/`)
+- Forecasting model training and evaluation (`src/models/`)
+- Consumption scenario simulation (`src/simulation/`)
+- Interactive visualization dashboard (`dashboard/`)
+- Automated unit and integration tests (`tests/`)
+
+## Planned Technology Stack
+- **Language:** Python 3.11
+- **Data Processing & Analysis:** pandas, numpy, scipy, pyarrow
+- **Machine Learning & Statistics:** scikit-learn, xgboost, statsmodels
+- **Visualization & Dashboard:** matplotlib, seaborn, altair, streamlit
+- **Notebooks & Exploration:** jupyter, jupyterlab, ipykernel
+
+## Initial Project Structure
+```text
+AI-powered-energy-consumption-forecasting/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── simulated/
+├── notebooks/
+├── src/
+│   ├── __init__.py
+│   ├── data/
+│   │   └── __init__.py
+│   ├── features/
+│   │   └── __init__.py
+│   ├── models/
+│   │   └── __init__.py
+│   ├── simulation/
+│   │   └── __init__.py
+│   └── utils/
+│       └── __init__.py
+├── models/
+├── dashboard/
+├── reports/
+├── tests/
+├── docs/
+├── .gitignore
+├── README.md
+└── requirements.txt
+```
+
+## Local Setup Instructions (Windows / PowerShell)
+1. Open the project folder in VS Code.
+2. Activate the existing virtual environment:
+   ```powershell
+   .\.venv\Scripts\Activate.ps1
+   ```
+3. Verify Python is running from `.venv`:
+   ```powershell
+   python --version
+   ```
+4. (Optional) If setting up on a new machine, install dependencies from `requirements.txt`:
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+## Project Status
+**Phase 1 — Project Structure and Initial Configuration (In Progress / Initialized)**
+
+Implementation is currently in progress. Only the foundational folder structure, configuration files, and package placeholders have been created. Dataset processing, model training, forecasting, simulation, and dashboard features have not been implemented yet.
