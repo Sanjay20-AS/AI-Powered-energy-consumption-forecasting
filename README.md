@@ -74,11 +74,12 @@ AI-powered-energy-consumption-forecasting/
    ```
 
 ## Project Status
-**Phase 3 — Data Preprocessing (Completed)**
+**Phase 4 — Exploratory Data Analysis (Completed)**
 
 - **Phase 1:** Project structure, `.gitignore`, `README.md`, and `requirements.txt` initialized.
 - **Phase 2:** Locally downloaded Building Data Genome Project 2 (BDG2) files (`electricity.csv`, `metadata.csv`, `weather.csv`) verified under `data/raw/bdg2/` and documented in `docs/dataset_sources.md` and `docs/data_dictionary.md`.
 - **Phase 3:** Implemented `src/data/preprocess.py`, selected `Hog_office_Betsy` based on data-quality evidence, generated `data/processed/selected_building_electricity.csv`, and documented findings in `docs/preprocessing_report.md`.
+- **Phase 4:** Completed exploratory data analysis in `notebooks/03_exploratory_data_analysis.ipynb`, generated 9 figures in `reports/figures/`, and documented findings in `docs/eda_report.md`.
 - Feature engineering, model training, forecasting, simulation, and dashboard features have not been implemented yet.
 
 ### Running Phase 3 Preprocessing
