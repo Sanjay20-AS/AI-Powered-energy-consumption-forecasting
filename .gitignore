@@ -27,4 +27,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-data/raw
+# Dataset directories
+data/raw/
+data/processed/
+data/simulated/
