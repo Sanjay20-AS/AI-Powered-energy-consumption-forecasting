@@ -74,6 +74,10 @@ AI-powered-energy-consumption-forecasting/
    ```
 
 ## Project Status
-**Phase 1 — Project Structure and Initial Configuration (In Progress / Initialized)**
+**Phase 2 — Dataset Acquisition and Inspection (Completed)**
 
-Implementation is currently in progress. Only the foundational folder structure, configuration files, and package placeholders have been created. Dataset processing, model training, forecasting, simulation, and dashboard features have not been implemented yet.
+- **Phase 1:** Project structure, `.gitignore`, `README.md`, and `requirements.txt` initialized.
+- **Phase 2:** Locally downloaded Building Data Genome Project 2 (BDG2) files (`electricity.csv`, `metadata.csv`, `weather.csv`) verified under `data/raw/bdg2/` and documented in `docs/dataset_sources.md` and `docs/data_dictionary.md`.
+- Dataset preprocessing, feature engineering, model training, forecasting, simulation, and dashboard features have not been implemented yet.
+
+**Next Phase:** Phase 3 — Data Preprocessing.
