@@ -74,13 +74,19 @@ AI-powered-energy-consumption-forecasting/
    ```
 
 ## Project Status
-**Phase 4 — Exploratory Data Analysis (Completed)**
+**Phase 5 — Feature Engineering (Completed)**
 
 - **Phase 1:** Project structure, `.gitignore`, `README.md`, and `requirements.txt` initialized.
 - **Phase 2:** Locally downloaded Building Data Genome Project 2 (BDG2) files (`electricity.csv`, `metadata.csv`, `weather.csv`) verified under `data/raw/bdg2/` and documented in `docs/dataset_sources.md` and `docs/data_dictionary.md`.
 - **Phase 3:** Implemented `src/data/preprocess.py`, selected `Hog_office_Betsy` based on data-quality evidence, generated `data/processed/selected_building_electricity.csv`, and documented findings in `docs/preprocessing_report.md`.
 - **Phase 4:** Completed exploratory data analysis in `notebooks/03_exploratory_data_analysis.ipynb`, generated 9 figures in `reports/figures/`, and documented findings in `docs/eda_report.md`.
-- Feature engineering, model training, forecasting, simulation, and dashboard features have not been implemented yet.
+- **Phase 5:** Implemented leakage-free next-hour feature engineering in `src/features/feature_engineering.py`, generated `data/processed/energy_features.csv` (`17,375` rows, `19` features), and added unit tests in `tests/test_features.py`.
+- Model training, forecasting, simulation, and dashboard features have not been implemented yet.
+
+### Running Phase 5 Feature Engineering
+```powershell
+.\.venv\Scripts\python.exe -m src.features.feature_engineering
+```
 
 ### Running Phase 3 Preprocessing
 ```powershell
